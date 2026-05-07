@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BinGo Kiosk - USB Port</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'DM Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-green-50 via-white to-slate-100 min-h-screen flex flex-col text-slate-800 overflow-hidden relative">
+
+    <!-- Shared Ambient Background for Theme Consistency -->
+    <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-green-300/20 rounded-full mix-blend-multiply filter blur-3xl opacity-70 pointer-events-none z-0"></div>
+    <div class="absolute bottom-1/4 right-1/4 w-[30rem] h-[30rem] bg-emerald-200/20 rounded-full mix-blend-multiply filter blur-3xl opacity-70 pointer-events-none z-0"></div>
+
+    <main class="flex-1 flex flex-col items-center justify-center p-10 max-w-7xl mx-auto w-full relative z-10">
+        <!-- <a href="screen_04_reward.html" class="absolute top-10 left-10 flex items-center gap-2 text-2xl font-medium text-slate-400 hover:text-green-600 transition-colors">
+            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+            Back
+        </a> -->
+
+        <img src="LOGO.png" alt="BinGo Logo" class="w-24 h-24 object-contain mb-8 drop-shadow-sm opacity-80" />
+
+        <div class="text-center mb-16">
+            <h1 class="text-6xl font-bold mb-6 tracking-tight text-slate-800">Choose a Charging Port</h1>
+            <p class="text-2xl text-slate-500 font-medium">Please pick an available USB port for your device.</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-8 w-full max-w-4xl">
+            <!-- Port 1 -->
+            <a href="screen_06_charging.html" class="block bg-white rounded-[2rem] border-2 border-green-200 shadow-sm p-8 flex items-center cursor-pointer hover:border-green-500 transition-colors group relative overflow-hidden text-left">
+                <div class="w-24 h-24 bg-green-50 rounded-full flex items-center justify-center mr-8 border border-green-100 shrink-0 z-10">
+                    <span class="text-3xl text-green-600">🔌</span>
+                </div>
+                <div class="flex-1 z-10">
+                    <h2 class="text-4xl font-bold text-slate-800 mb-2">Port 1</h2>
+                    <div class="inline-flex items-center gap-2 bg-green-50 text-green-700 px-4 py-1.5 rounded-full font-bold uppercase tracking-wider text-sm border border-green-200">
+                        <div class="w-2.5 h-2.5 bg-green-500 rounded-full animate-pulse"></div> Available
+                    </div>
+                </div>
+            </a>
+
+            <!-- Port 2 -->
+            <div class="bg-slate-100 rounded-[2rem] border border-slate-200 p-8 flex items-center opacity-70 cursor-not-allowed">
+                <div class="w-24 h-24 bg-slate-200 rounded-full flex items-center justify-center mr-8 shrink-0">
+                    <span class="text-3xl grayscale opacity-50">🔌</span>
+                </div>
+                <div class="flex-1">
+                    <h2 class="text-4xl font-bold text-slate-500 mb-2">Port 2</h2>
+                    <div class="inline-flex items-center gap-2 bg-slate-200 text-slate-600 px-4 py-1.5 rounded-full font-bold uppercase tracking-wider text-sm">
+                        <div class="w-2.5 h-2.5 bg-amber-500 rounded-full"></div> In Use
+                    </div>
+                </div>
+            </div>
+
+            <!-- Port 3 -->
+            <a href="screen_06_charging.html" class="block bg-white rounded-[2rem] border-2 border-green-200 shadow-sm p-8 flex items-center cursor-pointer hover:border-green-500 transition-colors group relative overflow-hidden text-left">
+                <div class="w-24 h-24 bg-green-50 rounded-full flex items-center justify-center mr-8 border border-green-100 shrink-0 z-10">
+                    <span class="text-3xl text-green-600">🔌</span>
+                </div>
+                <div class="flex-1 z-10">
+                    <h2 class="text-4xl font-bold text-slate-800 mb-2">Port 3</h2>
+                    <div class="inline-flex items-center gap-2 bg-green-50 text-green-700 px-4 py-1.5 rounded-full font-bold uppercase tracking-wider text-sm border border-green-200">
+                        <div class="w-2.5 h-2.5 bg-green-500 rounded-full animate-pulse"></div> Available
+                    </div>
+                </div>
+            </a>
+
+            <!-- Port 4 -->
+            <div class="bg-slate-100 rounded-[2rem] border border-slate-200 p-8 flex items-center opacity-80 cursor-not-allowed">
+                <div class="w-24 h-24 bg-slate-200 rounded-full flex items-center justify-center mr-8 shrink-0">
+                    <span class="text-3xl opacity-60 grayscale">⚠️</span>
+                </div>
+                <div class="flex-1">
+                    <h2 class="text-4xl font-bold text-slate-400 mb-2">Port 4</h2>
+                    <div class="inline-flex items-center gap-2 bg-red-50 text-red-600 px-4 py-1.5 rounded-full font-bold uppercase tracking-wider text-sm border border-red-100">
+                        <div class="w-2.5 h-2.5 bg-red-400 rounded-full"></div> Out of Order
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-20 flex gap-12 text-lg text-slate-500 font-medium">
+            <div class="flex items-center gap-3"><div class="w-4 h-4 rounded-full bg-green-500 shadow-sm"></div> Ready to use</div>
+            <div class="flex items-center gap-3"><div class="w-4 h-4 rounded-full bg-amber-500"></div> Currently in use</div>
+            <div class="flex items-center gap-3"><div class="w-4 h-4 rounded-full bg-red-400"></div> Maintenance required</div>
+        </div>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BinGo Kiosk - Reward</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'DM Sans', sans-serif; }
+        .font-mono { font-family: 'DM Mono', monospace; }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .animate-float { animation: float 4s ease-in-out infinite; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-green-50 via-white to-slate-100 min-h-screen flex flex-col text-slate-800 overflow-hidden relative">
+
+    <!-- Shared Ambient Background for Theme Consistency -->
+    <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-green-300/20 rounded-full mix-blend-multiply filter blur-3xl opacity-70 pointer-events-none z-0"></div>
+    <div class="absolute bottom-1/4 right-1/4 w-[30rem] h-[30rem] bg-emerald-200/20 rounded-full mix-blend-multiply filter blur-3xl opacity-70 pointer-events-none z-0"></div>
+
+    <!-- Additional Ambient decor for Reward -->
+    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-amber-400/10 rounded-full blur-[120px] mix-blend-overlay pointer-events-none z-0"></div>
+
+    <main class="flex-1 flex flex-col items-center justify-center p-10 z-10 relative">
+        
+        <img src="LOGO.png" alt="BinGo Logo" class="w-32 h-32 object-contain mb-6 drop-shadow-sm opacity-80 relative z-10" />
+
+        <div class="w-32 h-32 bg-gradient-to-tr from-amber-400 to-amber-500 rounded-full flex items-center justify-center shadow-xl shadow-amber-500/20 mb-8 border-4 border-white animate-bounce-slow">
+            <svg class="w-16 h-16 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+
+        <h1 class="text-6xl font-bold mb-4 tracking-tight text-slate-800 text-center">Great Job!</h1>
+        <p class="text-2xl text-slate-500 mb-12 font-medium">Thank you for disposing perfectly.</p>
+        
+        <div class="bg-white/90 backdrop-blur-xl border border-white p-12 rounded-[3rem] shadow-xl flex flex-col items-center min-w-[500px]">
+            <div class="text-xl font-bold uppercase tracking-widest text-slate-400 mb-2">Reward Earned</div>
+            <div class="text-[6rem] leading-none font-black text-amber-500 font-mono drop-shadow-sm mb-4">+5 MIN</div>
+            <div class="text-2xl font-medium text-slate-500 border-t border-slate-100 pt-6 mt-2 w-full text-center">
+                Device Charging Time
+            </div>
+        </div>
+
+        <a href="screen_05_usb.html" class="inline-block mt-16 bg-green-600 hover:bg-green-700 text-white text-3xl font-bold py-6 px-24 rounded-full shadow-sm active:scale-95 border-2 border-green-700 transition-colors">
+            Claim Reward &amp; Charge
+        </a>
+        
+        <a href="screen_01_idle.html" class="mt-8 text-xl text-slate-500 font-medium hover:text-slate-800 underline underline-offset-4 decoration-slate-300">
+            No thanks, exit session
+        </a>
+
+    </main>
+
+</body>
+</html>

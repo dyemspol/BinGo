@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BinGo Kiosk - Classification Result</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'DM Sans', sans-serif; }
+        @keyframes scale-in {
+            0% { transform: scale(0.5); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        .animate-scale-in { animation: scale-in 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; }
+        @keyframes load {
+            0% { width: 0%; }
+            100% { width: 100%; }
+        }
+        .animate-load { animation: load 2s ease-out forwards; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-green-50 via-white to-slate-100 min-h-screen flex flex-col text-slate-800 overflow-hidden relative">
+
+    <!-- Shared Ambient Background for Theme Consistency -->
+    <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-green-300/20 rounded-full mix-blend-multiply filter blur-3xl opacity-70 pointer-events-none z-0"></div>
+    <div class="absolute bottom-1/4 right-1/4 w-[30rem] h-[30rem] bg-emerald-200/20 rounded-full mix-blend-multiply filter blur-3xl opacity-70 pointer-events-none z-0"></div>
+
+    <main class="flex-1 flex flex-col items-center justify-center p-10 z-10 relative">
+        
+        <img src="LOGO.png" alt="BinGo Logo" class="w-32 h-32 object-contain mb-6 drop-shadow-sm" />
+
+        <!-- Large animated Success Circle -->
+        <div class="w-56 h-56 rounded-full bg-white border-8 border-green-500 flex items-center justify-center mb-10 shadow-[0_0_60px_rgba(34,197,94,0.2)] animate-scale-in relative">
+            <svg class="w-28 h-28 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+           
+        </div>
+
+        <h1 class="text-5xl font-bold mb-4 tracking-tight text-slate-800 text-center">Item Classified Successfully</h1>
+        
+        <div class="my-8 bg-green-700 text-white px-10 py-4 rounded-full shadow-xl flex items-center gap-4 animate-scale-in" style="animation-delay: 0.2s; opacity: 0;">
+            <span class="text-2xl opacity-70 uppercase tracking-widest font-semibold border-r border-green-500 pr-4">Type</span>
+            <span class="text-3xl font-bold tracking-widest text-white">METAL WASTE</span>
+        </div>
+
+        <div class="w-full max-w-3xl mt-10 flex flex-col items-center animate-scale-in" style="animation-delay: 0.4s; opacity: 0;">
+            <h2 class="text-2xl text-slate-500 font-medium mb-6">Sorting into correct bin slot...</h2>
+            
+            <div class="w-full h-6 bg-slate-200 rounded-full overflow-hidden shadow-inner p-1">
+                <div class="h-full bg-gradient-to-r from-green-400 to-green-600 rounded-full animate-load relative">
+                    <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+CiAgPHBhdGggZD0iTTAgMjBMMjAgMEgyMEwyMCAyMEgwWiIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjE1KSIvPgo8L3N2Zz4=')]"></div>
+                </div>
+            </div>
+            
+            <div class="w-full flex justify-between items-center mt-3 mb-10 text-lg font-bold text-slate-400">
+                <span>Initiating Motor</span>
+                <span class="text-green-600">100% Complete</span>
+            </div>
+
+            <div class="flex gap-6 justify-center w-full">
+                <a href="screen_02_detecting.html" class="inline-block bg-white text-green-700 hover:bg-slate-50 text-2xl font-bold py-5 px-12 rounded-full shadow-sm border-2 border-green-600 transition-colors">
+                    Insert another trash
+                </a>
+                <a href="screen_04_reward.html" class="inline-block bg-green-600 hover:bg-green-700 text-white text-2xl font-bold py-5 px-16 rounded-full shadow-sm border-2 border-green-700 transition-colors">
+                    Continue
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
